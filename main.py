@@ -9,6 +9,8 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: one line, 1-140 characters, ending with a period.
+    assert 1 <= len(LINE) <= 140 and LINE.endswith(".") and "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)
